@@ -1,0 +1,11 @@
+---
+- name: Setup Load Balancer
+  hosts: frontend
+  become: yes
+  vars:
+    # Apne Terraform backend_private_ips yahan likhein:
+    backend1_private_ip: "10.0.10.139"
+    backend2_private_ip: "10.0.10.168"
+    backup_backend_private_ip: "10.0.10.7"
+  roles:
+    - frontend

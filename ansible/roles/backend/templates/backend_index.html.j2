@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Backend {{ inventory_hostname }}</title>
+</head>
+<body>
+    <h1>Backend server: {{ inventory_hostname }}</h1>
+    <p>Public IP: {{ inventory_hostname }}</p>
+    <p>Private IP: {{ ansible_default_ipv4.address | default('unknown') }}</p>
+    <p>Welcome to the backend cluster!</p>
+</body>
+</html>
